@@ -155,10 +155,12 @@ My Daily Leetcode problem  Solutions
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/arpitaajagekar005/Leetcode-java-solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0707-design-linked-list](https://github.com/arpitaajagekar005/Leetcode-java-solutions/tree/main/0707-design-linked-list/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/arpitaajagekar005/Leetcode-java-solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/arpitaajagekar005/Leetcode-java-solutions/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -194,4 +196,8 @@ My Daily Leetcode problem  Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/arpitaajagekar005/Leetcode-java-solutions/tree/main/0051-n-queens/) | Hard |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/arpitaajagekar005/Leetcode-java-solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 <!---LeetCode Topics End-->
